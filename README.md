@@ -14,13 +14,13 @@ This repository contains R scripts and data used to construct and validate a pro
 - Validation using Ridge Cox regression model and Time-dependent ROC analysis
 
 ## Files Description
-- `63514 WGCNA.R` – WGCNA analysis for GSE63514
-- `7803 WGCNA.R` – WGCNA analysis for GSE7803
+- `GSE63514 WGCNA.R` – WGCNA analysis for GSE63514
+- `GSE7803 WGCNA.R` – WGCNA analysis for GSE7803
 - `ESTIMATES63514.R` – ESTIMATE score calculation for GSE63514
 - `ESTIMATES7803.R` – ESTIMATE score calculation for GSE7803
 - `GSE63514 DEGs analysis.R` – DEG analysis for GSE63514
 - `GSE7803 DEGs analysis.R` – DEG analysis for GSE7803
-- `Validate (Prognostic model).R` – Model validation
+- `Validate_ridge 2026.R` – Model validation
 
 ## Contact
 For questions, please contact: Khaohom2802@gmail.com
