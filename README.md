@@ -6,14 +6,15 @@ This repository contains R scripts and data used to construct and validate a pro
 - TCGA cervical cancer dataset >> https://portal.gdc.cancer.gov/projects/TCGA-CESC
 - GEO datasets: GSE63514 >> https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63514
                 GSE7803 >> https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE7803
-- ScRNAseq GSE
+- ScRNAseq: GSE236738 >> https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236738
+
 ## Methods
 - Differential gene expression analysis (DEGs)
 - XCell algorithm (https://comphealth.ucsf.edu/app/xcell) for fibroblast enrichment score
 - ESTIMATE algorithm for stromal cell enrichment score
 - WGCNA analysis
+- ScRNA-seq analysis
 - Validation using Ridge Cox regression model and Time-dependent ROC analysis
-- ScRNA-seq: GSE236738 >> https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236738
 
 ## Files Description
 - `GSE63514 WGCNA.R` – WGCNA analysis for GSE63514
